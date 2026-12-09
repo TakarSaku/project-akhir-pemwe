@@ -63,7 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Masuk — PocketFlow</title>
+    <title>Masuk — TakarSaku</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <div class="auth-frame">
         <!-- Panel Kiri: Bezel Card Editorial (Tanpa Angka Anggaran) -->
-        <aside class="auth-showcase-wrap" aria-label="Pengenalan PocketFlow">
+        <aside class="auth-showcase-wrap" aria-label="Pengenalan TakarSaku">
             <div class="auth-showcase-card">
                 <div class="showcase-copy">
                     <h1 class="showcase-title">
@@ -124,7 +124,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>
                         </svg>
                     </span>
-                    <span class="auth-brand-title">PocketFlow</span>
+                    <span class="auth-brand-title">TakarSaku</span>
                 </div>
 
                 <div class="auth-heading-center">
@@ -200,7 +200,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </form>
 
                 <p class="auth-bottom-note">
-                    PocketFlow &bull; Pengelolaan Uang Saku Bulanan
+                    TakarSaku &bull; Pengelolaan Uang Saku Bulanan
                 </p>
             </div>
         </main>

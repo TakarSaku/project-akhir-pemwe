@@ -116,7 +116,7 @@ const TEMA_VALID = ['light', 'dark'];
 
 function getThemePreference(): string
 {
-    $cookieTema = $_COOKIE['pocketflow_theme'] ?? 'light';
+    $cookieTema = $_COOKIE['takarsaku_theme'] ?? 'light';
     return in_array($cookieTema, TEMA_VALID, true) ? $cookieTema : 'light';
 }
 
@@ -127,13 +127,13 @@ function setThemePreference(string $tema): bool
     }
 
     $isHttps = !empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off';
-    setcookie('pocketflow_theme', $tema, [
+    setcookie('takarsaku_theme', $tema, [
         'expires'  => time() + (86400 * 30),
         'path'     => '/',
         'secure'   => $isHttps,
         'httponly' => true,
         'samesite' => 'Lax',
     ]);
-    $_COOKIE['pocketflow_theme'] = $tema;
+    $_COOKIE['takarsaku_theme'] = $tema;
     return true;
 }

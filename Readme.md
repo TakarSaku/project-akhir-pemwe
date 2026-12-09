@@ -1,4 +1,4 @@
-# PocketFlow — Pengelolaan Uang Saku Bulanan
+# TakarSaku — Pengelolaan Uang Saku Bulanan
 
 Aplikasi web berbasis PHP untuk mencatat, mengalokasikan, dan mengevaluasi pos pengeluaran uang saku bulanan mahasiswa. Pengembangan pada **Pertemuan 11** melanjutkan modul logika dan gaya dasar dari **Pertemuan 10** dengan menambahkan autentikasi pengguna, manajemen sesi, perlindungan CSRF, pola _Post-Redirect-Get_ (PRG), validasi sisi server, serta penyimpanan preferensi tema melalui _cookie_.
 
@@ -12,7 +12,7 @@ Aplikasi web berbasis PHP untuk mencatat, mengalokasikan, dan mengevaluasi pos p
   - Pembatasan akses halaman dasbor dan form tambah data bagi pengguna yang belum login (`requireLogin()`).
 - **Keamanan Form & Preferensi Cookie**
   - Validasi token **CSRF** (`hash_equals()`) pada seluruh aksi `POST` (login, logout, tambah pos, dan pengubahan tema).
-  - Penyimpanan preferensi tampilan (_Light Mode_ / _Dark Mode_) ke dalam _cookie_ `pocketflow_theme` selama 30 hari dengan validasi _whitelist_.
+  - Penyimpanan preferensi tampilan (_Light Mode_ / _Dark Mode_) ke dalam _cookie_ `takarsaku_theme` selama 30 hari dengan validasi _whitelist_.
 - **Dasbor Dua Tab (`Ringkasan` & `Rincian Alokasi`)**
   - **Tab Ringkasan:** Menampilkan sisa aktual, simulasi dana darurat (`0%`–`20%`), sisa efektif, proporsi serapan per kategori, progres realisasi tiap kelompok pos, serta daftar pos berstatus _Waspada_ atau _Overbudget_.
   - **Tab Rincian Alokasi:** Menyediakan pencarian kata kunci, filter kategori, dan simulasi cadangan via metode `GET` yang diolah menggunakan fungsi `olahRincianPos()` dari `pertemuan10/function.php`.

@@ -151,7 +151,7 @@ $donutGradient = !empty($gradientStops)
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $activeTab === 'rincian' ? 'Rincian Alokasi' : 'Ringkasan' ?> — PocketFlow</title>
+    <title><?= $activeTab === 'rincian' ? 'Rincian Alokasi' : 'Ringkasan' ?> — TakarSaku</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -171,7 +171,7 @@ $donutGradient = !empty($gradientStops)
                             <path d="M18 12a2 2 0 0 0 0 4h4v-4Z"/>
                         </svg>
                     </span>
-                    <span class="app-brand-name">PocketFlow</span>
+                    <span class="app-brand-name">TakarSaku</span>
                 </a>
 
                 <nav class="app-tabs" aria-label="Navigasi halaman utama">

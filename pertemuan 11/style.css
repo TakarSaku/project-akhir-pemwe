@@ -1,6 +1,6 @@
 @import url("../pertemuan10/style.css");
 
-/* === PocketFlow Design Tokens === */
+/* === TakarSaku Design Tokens === */
 :root {
   --pf-bg: #f4f6f4;
   --pf-card: #ffffff;
@@ -63,7 +63,7 @@ html {
   }
 }
 
-/* === Dark Mode (Cookie pocketflow_theme = dark) === */
+/* === Dark Mode (Cookie takarsaku_theme = dark) === */
 body.theme-dark {
   --pf-bg: #0b0f0d;
   --pf-card: #131916;
